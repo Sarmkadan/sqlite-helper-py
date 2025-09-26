@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sqlite-helper-py"
+version = "1.0.0"
+description = "Zero-config SQLite helper for Python - migrations, CRUD generation, connection pooling, WAL"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Vladyslav Zaiets", email = "rutova2@gmail.com" }
+]
+keywords = ["sqlite", "database", "orm", "helper", "migrations", "crud", "wal"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Database",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://sarmkadan.com"
+Repository = "https://github.com/Sarmkadan/sqlite-helper-py"
+"Bug Tracker" = "https://github.com/Sarmkadan/sqlite-helper-py/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sqlite_helper_py"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "sqlite_helper_py/",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+]
